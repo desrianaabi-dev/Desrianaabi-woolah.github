@@ -1,0 +1,6 @@
+[index.html](https://github.com/user-attachments/files/23582329/index.html)
+[kontak.html](https://github.com/user-attachments/files/23582332/kontak.html)[Tentang.html](https://github.com/user-attachments/files/23582341/Tentang.html)
+[style1.css](https://github.com/user-attachments/files/23582340/style1.css)
+[Review.html](https://github.com/user-attachments/files/23582339/Review.html)
+[Produk.html](https://github.com/user-attachments/files/23582338/Produk.html)
+[order.html](https://github.com/user-attachments/files/23582334/order.html)
